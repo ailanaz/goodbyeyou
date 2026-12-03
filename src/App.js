@@ -2420,7 +2420,7 @@ function Navigation() {
             ))}
           </ul>
           <Link to="/" className="nav-logo">
-            <img src="/logo-full-cropped.png" alt="Goodbye You" className="nav-logo-image" />
+            <img src={`${process.env.PUBLIC_URL}/logo-full-cropped.png`} alt="Goodbye You" className="nav-logo-image" />
             <span className="nav-logo-tagline">Goodbye to you. Goodbye from you. Goodbye for you.</span>
           </Link>
           <ul className="nav-links nav-links-right">
@@ -2471,7 +2471,7 @@ function Footer() {
         <div className="footer-grid">
           <div className="footer-brand">
             <Link to="/" className="footer-logo">
-              <img src="/logo-wordmark.png" alt="Goodbye You" className="footer-logo-image" />
+              <img src={`${process.env.PUBLIC_URL}/logo-wordmark.png`} alt="Goodbye You" className="footer-logo-image" />
             </Link>
             <p>
               Alternative funeral planning resources with state-specific information. Helpful next steps and guidance for all.
@@ -2511,7 +2511,7 @@ function HomeAboutSection() {
     {
       eyebrow: 'State resources',
       variant: 'education',
-      image: '/time-w.png',
+      image: `${process.env.PUBLIC_URL}/time-w.png`,
       imageLabel: 'Alternative Funeral Options',
       imageLink: { path: '/alternative-funeral-options', label: 'Search Your State' },
       title: <>Resources for arranging<br />uncommon funeral services</>,
@@ -2526,7 +2526,7 @@ function HomeAboutSection() {
     {
       eyebrow: 'Explore options',
       variant: 'state',
-      image: '/no-time-w.png',
+      image: `${process.env.PUBLIC_URL}/no-time-w.png`,
       imageLabel: 'Explore Alternative Options',
       imageLink: { path: '/exploreoptions', label: 'View All Options' },
       title: <>A comprehensive list of<br />alternative after-death options</>,
@@ -2541,7 +2541,7 @@ function HomeAboutSection() {
     {
       eyebrow: 'Support',
       variant: 'providers',
-      image: '/questions-w.png',
+      image: `${process.env.PUBLIC_URL}/questions-w.png`,
       imageLabel: 'Arrangements Checklist',
       imageLink: { path: '/after-death-steps', label: 'Navigate the Steps' },
       title: <>Know what to do<br />when a loss occurs</>,
@@ -2570,19 +2570,19 @@ function HomePage() {
       title: 'Select your state',
       description:
         'Access the specific logistical resources for the state where the service will occur.',
-      icon: <img src="/Select%20your%20state.png" alt="" className="home-guidance-icon-image" />,
+      icon: <img src={`${process.env.PUBLIC_URL}/Select%20your%20state.png`} alt="" className="home-guidance-icon-image" />,
     },
     {
       title: 'View integrated logistics',
       description:
         'Review state-specific availability, service provider information and regulatory resources.',
-      icon: <img src="/View%20integrated%20logistics.png" alt="" className="home-guidance-icon-image" />,
+      icon: <img src={`${process.env.PUBLIC_URL}/View%20integrated%20logistics.png`} alt="" className="home-guidance-icon-image" />,
     },
     {
       title: 'Get Organized',
       description:
         'Navigate comprehensive checklists for both pre-need and at-need situations, designed for clarity, to walk you through every step from essential tasks to final arrangements.',
-      icon: <img src="/Access%20regulatory%20resources.png" alt="" className="home-guidance-icon-image" />,
+      icon: <img src={`${process.env.PUBLIC_URL}/Access%20regulatory%20resources.png`} alt="" className="home-guidance-icon-image" />,
     },
   ];
 
@@ -2592,7 +2592,7 @@ function HomePage() {
         className="home-hero"
         style={{
           backgroundImage:
-            "linear-gradient(180deg, rgba(24, 33, 49, 0.08) 0%, rgba(24, 33, 49, 0.26) 40%, rgba(24, 33, 49, 0.7) 100%), url('/HourGlass.jpg')",
+            "linear-gradient(180deg, rgba(24, 33, 49, 0.08) 0%, rgba(24, 33, 49, 0.26) 40%, rgba(24, 33, 49, 0.7) 100%), url('" + process.env.PUBLIC_URL + "/HourGlass.jpg')",
         }}
       >
         <div className="container">
@@ -2614,7 +2614,7 @@ function HomePage() {
           </p>
           <div className="home-plan-preview-shell">
             <div className="home-plan-preview-art">
-              <img src="/state-page-current.png" alt="Current state page layout preview" />
+              <img src={`${process.env.PUBLIC_URL}/state-page-current.png`} alt="Current state page layout preview" />
             </div>
             <div className="home-plan-preview-copy">
               <div className="home-guidance-list">
